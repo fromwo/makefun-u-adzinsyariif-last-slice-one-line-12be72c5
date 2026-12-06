@@ -2,9 +2,9 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // Last Slice, One Line.
-// v3: the last slice in the box files its farewell after three days.
+// v4: the last slice in the box speaks for itself after three days.
 const ENTRY =
-  "Three days in this box and nobody wants me — I'm the last slice, stale at the edges, and tonight the lid closes for good.";
+  "I've been the last slice since Tuesday, watching everyone take the good pieces — tonight the box closes on me, and honestly, I'm relieved.";
 
 if (ENTRY.length < 1 || ENTRY.length > 140) {
   throw new Error(`entry must be 1-140 characters, got ${ENTRY.length}`);
